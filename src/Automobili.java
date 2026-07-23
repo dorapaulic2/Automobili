@@ -98,8 +98,11 @@ public class Automobili {
     }
 
     public void usporavanje(int iznos) {
+        trenutnaBrzina -= iznos;
+        if (trenutnaBrzina < 0){
+            trenutnaBrzina=0;
+        }
         if (trenutnaBrzina > 0) {
-            trenutnaBrzina -= iznos;
             System.out.println("Auto usporava te je brzina " + trenutnaBrzina);
         }
         else {
